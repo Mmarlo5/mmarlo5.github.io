@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlo Rossi | Public Affairs & Political Science</title>
+<meta name="description" content="Marlo Rossi, Ph.D. candidate at Rutgers University–Camden. Research on democratic representation, public opinion, and state policy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F5F6F4;
+    --ink: #1E2433;
+    --muted: #5B6272;
+    --rule: #D9DCE1;
+    --policy: #7A3E65;   /* plum: policy */
+    --opinion: #2F7F86;  /* teal: opinion */
+    --link: #2B5C8A;
+    --measure: 40rem;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Public Sans", system-ui, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--link); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  a:hover { color: var(--policy); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--opinion); outline-offset: 3px; border-radius: 2px; }
+  h1, h2, h3 { font-family: "Spectral", Georgia, serif; font-weight: 500; line-height: 1.15; margin: 0; }
+
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* Header */
+  .site-header { border-bottom: 1px solid var(--rule); }
+  .site-header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-top: 1rem; padding-bottom: 1rem; flex-wrap: wrap; }
+  .wordmark { font-family: "Spectral", serif; font-size: 1.15rem; color: var(--ink); text-decoration: none; }
+  .site-nav { display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: 0.95rem; }
+  .site-nav a { color: var(--muted); text-decoration: none; }
+  .site-nav a:hover { color: var(--ink); }
+
+  /* Hero */
+  .hero { padding: 4.5rem 0 3.5rem; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3.5rem; align-items: center; }
+  .hero h1 { font-size: clamp(2.75rem, 6vw, 4.5rem); letter-spacing: -0.01em; }
+  .hero .role { margin: 1rem 0 0; color: var(--muted); font-size: 1.05rem; }
+  .hero .question {
+    font-family: "Spectral", serif; font-style: italic; font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+    line-height: 1.35; margin: 2rem 0 0; max-width: 26ch;
+  }
+  .hero .actions { margin-top: 2rem; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 0.6rem 1.1rem; border: 1px solid var(--ink); border-radius: 3px;
+    color: var(--ink); text-decoration: none; font-weight: 500; font-size: 0.95rem;
+  }
+  .btn.primary { background: var(--ink); color: var(--paper); }
+  .btn:hover { background: var(--policy); border-color: var(--policy); color: #fff; }
+
+  /* The gap graphic */
+  .gap-figure { margin: 0; }
+  .gap-figure svg { width: 100%; height: auto; display: block; overflow: visible; }
+  .gap-figure figcaption { font-size: 0.875rem; color: var(--muted); margin-top: 0.75rem; max-width: 34ch; }
+  .axis-label { font-family: "Public Sans", sans-serif; font-size: 13px; fill: var(--muted); }
+  .marker-label { font-family: "Public Sans", sans-serif; font-size: 15px; font-weight: 600; }
+  .gap-label { font-family: "Spectral", serif; font-style: italic; font-size: 22px; fill: var(--ink); }
+  .policy-group, .gap-group { transition: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    .policy-group { animation: slide 1.6s cubic-bezier(.2,.7,.2,1) 0.4s both; }
+    .gap-group { animation: grow 1.6s cubic-bezier(.2,.7,.2,1) 0.4s both; transform-origin: 170px 0; }
+    @keyframes slide { from { transform: translateX(-210px); } to { transform: translateX(0); } }
+    @keyframes grow { from { transform: scaleX(0); opacity: 0; } 40% { opacity: 1; } to { transform: scaleX(1); opacity: 1; } }
+  }
+
+  /* Sections */
+  section { padding: 3.5rem 0; border-top: 1px solid var(--rule); }
+  .section-grid { display: grid; grid-template-columns: 14rem 1fr; gap: 2.5rem; }
+  .section-grid > h2 { font-size: 1.7rem; position: sticky; top: 1.5rem; align-self: start; }
+  .section-body { max-width: var(--measure); }
+  .section-body p { margin: 0 0 1rem; }
+  .section-body h3 { font-size: 1.3rem; margin: 2rem 0 0.75rem; }
+  .section-body h3:first-child { margin-top: 0; }
+
+  .finding {
+    margin: 1.75rem 0; padding: 1.25rem 0 1.25rem 1.25rem; border-left: 3px solid var(--policy);
+    font-family: "Spectral", serif; font-size: 1.3rem; line-height: 1.45;
+  }
+
+  .wide-figure { margin: 2rem 0 0; }
+  .wide-figure img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); border-radius: 4px; background: #fff; }
+  .wide-figure figcaption { font-size: 0.875rem; color: var(--muted); margin-top: 0.75rem; }
+
+  .fig-grid { display: grid; grid-template-columns: 1fr; gap: 2.5rem; }
+  .fig-grid figure { margin: 0; }
+  .fig-grid img { width: 100%; height: auto; display: block; border: 1px solid var(--rule); border-radius: 4px; background: #fff; }
+  .fig-grid h3 { font-size: 1.2rem; margin: 0 0 0.75rem; }
+  .fig-grid figcaption { font-size: 0.875rem; color: var(--muted); margin-top: 0.75rem; }
+  .pubs { list-style: none; padding: 0; margin: 0; }
+  .pubs li { padding: 1rem 0; border-bottom: 1px solid var(--rule); }
+  .pubs li:first-child { padding-top: 0; }
+  .pubs .title { font-family: "Spectral", serif; font-size: 1.15rem; line-height: 1.35; display: block; color: var(--ink); }
+  .pubs .meta { font-size: 0.925rem; color: var(--muted); display: block; margin-top: 0.3rem; }
+  .pubs .venue { font-style: italic; }
+  .status {
+    display: inline-block; font-size: 0.8rem; font-weight: 500; padding: 0.05rem 0.5rem; border-radius: 999px;
+    margin-right: 0.4rem; vertical-align: 0.1em;
+  }
+  .status.review { background: #E6F0F1; color: #1F5A60; }
+  .status.prep { background: #EFE8EE; color: #5E2F4E; }
+
+  .entries { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.25rem; }
+  .entries strong { font-weight: 600; }
+  .entries p { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.975rem; }
+
+  .courses { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.5rem; }
+  .course { border-top: 3px solid var(--opinion); padding-top: 1rem; }
+  .course h3 { margin: 0 0 0.35rem; font-size: 1.2rem; }
+  .course .when { font-size: 0.875rem; color: var(--muted); }
+  .course p { font-size: 0.975rem; margin: 0.6rem 0; }
+
+  .skills { margin: 0; display: grid; grid-template-columns: 11rem 1fr; gap: 0.9rem 1.5rem; }
+  .skills dt { font-weight: 600; }
+  .skills dd { margin: 0; color: var(--muted); }
+
+  .awards { padding-left: 1.1rem; margin: 0; }
+  .awards li { margin-bottom: 0.4rem; }
+  .awards .yr { color: var(--muted); }
+
+  footer { border-top: 1px solid var(--rule); padding: 2.5rem 0 3rem; color: var(--muted); font-size: 0.95rem; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+
+  .headshot { width: 7.5rem; height: 7.5rem; object-fit: cover; border-radius: 50%; float: right; margin: 0 0 1rem 1.5rem; }
+
+  @media (max-width: 860px) {
+    .hero { padding: 3rem 0 2.5rem; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 2.5rem; }
+    .section-grid { grid-template-columns: 1fr; gap: 1.25rem; }
+    .section-grid > h2 { position: static; }
+    .courses { grid-template-columns: 1fr; }
+    .skills { grid-template-columns: 1fr; gap: 0.2rem; }
+    .skills dd { margin-bottom: 0.8rem; }
+  }
+  @media (max-width: 520px) {
+    .site-nav { gap: 0.9rem; font-size: 0.9rem; }
+    .headshot { width: 5.5rem; height: 5.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="#top">Marlo Rossi</a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#figures">Figures</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#skills">Methods</a>
+      <a href="Marlo_Rossi_CV.pdf">CV</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Marlo Rossi</h1>
+        <p class="role">Ph.D. Candidate in Public Affairs &amp; Community Development, Rutgers University–Camden. Expected May 2027.</p>
+        <p class="question">Do people get the policies they want? I measure how far, and in which direction, policy departs from public opinion.</p>
+        <div class="actions">
+          <a class="btn primary" href="Marlo_Rossi_CV.pdf">Download CV</a>
+          <a class="btn" href="mailto:mgr121@scarletmail.rutgers.edu">Email me</a>
+        </div>
+      </div>
+
+      <figure class="gap-figure">
+        <svg viewBox="0 0 520 230" role="img" aria-labelledby="gapTitle gapDesc">
+          <title id="gapTitle">The Policy Gap</title>
+          <desc id="gapDesc">A scale from more permissive to more restrictive. Public opinion sits near the middle, policy sits farther toward restrictive, and the distance between them is the Policy Gap.</desc>
+          <line x1="20" y1="130" x2="500" y2="130" stroke="#1E2433" stroke-width="1.5"/>
+          <line x1="20" y1="122" x2="20" y2="138" stroke="#1E2433" stroke-width="1.5"/>
+          <line x1="500" y1="122" x2="500" y2="138" stroke="#1E2433" stroke-width="1.5"/>
+          <text class="axis-label" x="20" y="165">More permissive</text>
+          <text class="axis-label" x="500" y="165" text-anchor="end">More restrictive</text>
+
+          <g class="gap-group">
+            <rect x="170" y="118" width="210" height="24" fill="#7A3E65" opacity="0.14"/>
+            <path d="M170 92 V84 H380 V92" fill="none" stroke="#1E2433" stroke-width="1.2"/>
+            <text class="gap-label" x="275" y="72" text-anchor="middle">the Policy Gap</text>
+          </g>
+
+          <g>
+            <circle cx="170" cy="130" r="11" fill="#2F7F86"/>
+            <text class="marker-label" x="170" y="205" text-anchor="middle" fill="#2F7F86">Public opinion</text>
+          </g>
+          <g class="policy-group">
+            <circle cx="380" cy="130" r="11" fill="#7A3E65"/>
+            <text class="marker-label" x="380" y="205" text-anchor="middle" fill="#7A3E65">State policy</text>
+          </g>
+        </svg>
+        <figcaption>A positive gap means policy is more restrictive than opinion; a negative gap means it is more permissive.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="research">
+    <div class="wrap section-grid">
+      <h2>Research</h2>
+      <div class="section-body">
+        <img class="headshot" src="headshot.jpg" alt="Portrait of Marlo Rossi">
+        <p>I study democratic representation, public opinion, and state policymaking, with particular attention to when and why state policies depart from the preferences of the people they govern. My work combines large survey and administrative datasets, small-area opinion estimation, and visualization.</p>
+        <p>My dissertation, <em>Policy Congruence and Public Opinion on Abortion in the United States, 2000–2024</em>, develops the <strong>Policy Gap</strong>: a continuous, directional measure of the distance between state abortion policy and state public opinion across 48 states and 25 years. It draws on restricted-use General Social Survey state identifiers, the State Policy Database, and the American Community Survey.</p>
+
+        <p class="finding">Policy, not public opinion, drives the gap. Partisan governments differ sharply in the abortion policies they enact, while opinion in their states differs far less.</p>
+
+        <figure class="wide-figure">
+          <a href="Gap_Government%20(1).png"><img src="Gap_Government%20(1).png" alt="Line chart of the Policy–Opinion Gap from 2000 to 2024 by state government type. Unified Republican and divided governments trend upward from negative to positive gaps; unified Democratic governments stay mostly below zero." loading="lazy"></a>
+          <figcaption>Unadjusted Policy–Opinion Gap by state government type, 2000–2024. Shaded areas show uncertainty around the estimates.</figcaption>
+        </figure>
+
+        <p style="margin-top:1.5rem"><a href="Rossi_APSA_2026_Policy_Gap_Slides.pdf">View my APSA 2026 presentation slides</a></p>
+
+        <h3>Applied and local research</h3>
+        <ul class="entries">
+          <li><strong>"Is South Jersey Getting Its Fair Share of Public Goods?"</strong><p>Research assistant on Dr. Shauna Shames's faculty fellowship project, assembling and mapping county-level data on public goods provision across New Jersey.</p></li>
+          <li><strong>Senator Walter Rand Institute for Public Affairs</strong><p>Mixed-methods research and program evaluation, including the Clayton Model. Author of <a href="Abortion_Access_Cory_Rand.pdf"><em>Abortion Access and Public Opinion in Southern New Jersey</em></a>, funded by the Cory A. Rand Graduate Research Scholarship.</p></li>
+          <li><strong>Center for Urban Research &amp; Education</strong><p>Created and maintain a Camden school-level dataset for an education-equity research project.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="figures">
+    <div class="wrap section-grid">
+      <h2>Figures</h2>
+      <div class="section-body">
+        <p>Selected figures from my dissertation, built in Stata.</p>
+        <div class="fig-grid">
+          <figure>
+            <h3>Legislatures and governors</h3>
+            <a href="leg_gov_margins.png"><img src="leg_gov_margins.png" alt="Adjusted Policy Gap by legislative control and governor party, with confidence intervals. Republican legislatures show positive gaps under either governor; a Democratic legislature with a Democratic governor shows the most negative gap." loading="lazy"></a>
+            <figcaption>Adjusted Policy Gap by party control of the legislature and the governor's party, with 95% confidence intervals. Positive values mean policy is more restrictive than opinion.</figcaption>
+          </figure>
+          <figure>
+            <h3>The largest restrictive gaps</h3>
+            <a href="mrp_largest_gaps.png"><img src="mrp_largest_gaps.png" alt="Dot plot of the ten state-years with the largest positive MRP Policy Gaps, such as Missouri 2024 and Indiana 2022, showing standardized opinion and policy scores." loading="lazy"></a>
+            <figcaption>The ten state-years with the largest positive Policy Gaps using MRP opinion estimates. Circles show standardized public opinion, squares show standardized policy restrictiveness, and the number at right is the gap.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="wrap section-grid">
+      <h2>Publications</h2>
+      <div class="section-body">
+        <ul class="pubs">
+          <li>
+            <span class="title">Out of Step? The Policy Gap as a Directional Measure of Abortion Policy–Opinion Congruence</span>
+            <span class="meta"><span class="status review">Under review</span><strong>Rossi, M.</strong> <span class="venue">State Politics and Policy Quarterly</span></span>
+          </li>
+          <li>
+            <span class="title">State Abortion Policy and Public Opinion: Evidence on Policy Feedback and Gender, 2000–2024</span>
+            <span class="meta"><span class="status review">Under review</span><strong>Rossi, M.</strong>, &amp; Scoglio, A. J. <span class="venue">Policy Studies Journal</span></span>
+          </li>
+          <li>
+            <span class="title">Hispanic Household Preferences for Traditional Public Schools within Universal Enrollment in Camden, NJ</span>
+            <span class="meta"><span class="status review">Under review</span>Hayes, M., Sarubbi, G., Silvasay, S., Jargowsky, P., Rosen, J., Thomas, R., Fleck, C. J., <strong>Rossi, M.</strong>, &amp; Danley, S. <span class="venue">Urban Affairs Review</span></span>
+          </li>
+          <li>
+            <span class="title">Estimating State-Level Abortion Opinion Using the General Social Survey, 2000–2024</span>
+            <span class="meta"><span class="status prep">In preparation</span><strong>Rossi, M.</strong>, &amp; Okulicz-Kozaryn, A.</span>
+          </li>
+          <li>
+            <span class="title">Shifting Landscapes: State Context and Abortion Attitudes in the United States, 1972–2024</span>
+            <span class="meta"><span class="status prep">In preparation</span><strong>Rossi, M.</strong> Earlier version presented at the 2025 Midwest Political Science Association meeting.</span>
+          </li>
+        </ul>
+
+        <h3>Public scholarship</h3>
+        <p><a href="https://theconversation.com/abortion-laws-show-that-public-policy-doesnt-always-line-up-with-public-opinion-274699">"Abortion Laws Show That Public Policy Doesn't Always Line Up with Public Opinion"</a>, <em>The Conversation</em>, 2026. Republished by <em>The Washington Post</em> and <em>Yahoo News</em>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <div class="wrap section-grid">
+      <h2>Teaching</h2>
+      <div class="section-body">
+        <p>I design courses that connect theory with live questions of public policy, institutional responsibility, inequality, and democratic participation. Both courses I have taught received 5.0 out of 5.0 student evaluations.</p>
+        <div class="courses">
+          <div class="course">
+            <h3>Title IX and Gender Equity</h3>
+            <span class="when">Lecturer, Spring 2026</span>
+            <p>Title IX law, institutional policy, and intersectional approaches to gender equity.</p>
+            <a href="TitleIX_Syllabus.pdf">View syllabus</a>
+          </div>
+          <div class="course">
+            <h3>Urban Studies</h3>
+            <span class="when">Lecturer, Spring 2025</span>
+            <p>Planning justice, housing equity, urban inequality, and gender.</p>
+            <a href="UrbanStudies_Syllabus.pdf">View syllabus</a>
+          </div>
+        </div>
+        <p style="margin-top:1.75rem">I am prepared to teach American politics, state politics and policy, public policy, public opinion, research methods and statistics, gender and politics, and urban policy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap section-grid">
+      <h2>Methods</h2>
+      <div class="section-body">
+        <dl class="skills">
+          <dt>Quantitative</dt>
+          <dd>State-year panel analysis, fixed-effects models, multilevel modeling, multilevel regression and poststratification (MRP), survey-weighted analysis, policy measurement, dataset construction</dd>
+          <dt>Visualization</dt>
+          <dd>Maps, trend figures, and margins plots in Stata, Python, and QGIS</dd>
+          <dt>Qualitative and applied</dt>
+          <dd>Interview coding, thematic analysis, mixed methods, program evaluation, survey design</dd>
+          <dt>Software</dt>
+          <dd>Stata, R, Python, SPSS, NVivo, Qualtrics, QGIS, LaTeX, Excel</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="awards">
+    <div class="wrap section-grid">
+      <h2>Awards and service</h2>
+      <div class="section-body">
+        <ul class="awards">
+          <li>Chancellor's Dissertation Completion Award, Rutgers University–Camden <span class="yr">(2026)</span></li>
+          <li>SPARK Award, Political Communication Section, American Political Science Association <span class="yr">(2026)</span></li>
+          <li>Health Politics and Policy Section Travel Grant, APSA <span class="yr">(2026)</span></li>
+          <li>Annual Meeting Travel Grant, APSA <span class="yr">(2026)</span></li>
+          <li>Cory A. Rand Graduate Research Scholarship, Rutgers University–Camden <span class="yr">(2024–2025)</span></li>
+          <li>Discussant, Division 31: Women, Gender, and Politics, APSA Annual Meeting <span class="yr">(2026)</span></li>
+        </ul>
+        <h3>Beyond research</h3>
+        <p>Outside of research and teaching, I am usually reading a novel, planning a trip, or finding another reason to visit a Disney park or cruise. Strong coffee is generally involved.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Marlo Rossi, Rutgers University–Camden</span>
+    <span>
+      <a href="mailto:mgr121@scarletmail.rutgers.edu">mgr121@scarletmail.rutgers.edu</a> &nbsp;|&nbsp;
+      <a href="https://linkedin.com/in/marlo-rossi-1995-rutgers">LinkedIn</a> &nbsp;|&nbsp;
+      <a href="https://github.com/mmarlo5">GitHub</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
